@@ -4,7 +4,7 @@
 
 **Project tracking and monitoring:** The system should enable stakeholders to track project progress against milestones, deadlines, and budgets. This could include features like Gantt charts, dashboards, and real-time reports.
 
-**Collaboration and communication tools: ** The platform should facilitate communication and collaboration between project teams, stakeholders, and external partners. This could include features like chat, forums, video conferencing, and document sharing.
+**Collaboration and communication tools:** The platform should facilitate communication and collaboration between project teams, stakeholders, and external partners. This could include features like chat, forums, video conferencing, and document sharing.
 
 **Risk management and mitigation:** The system should help identify and manage potential risks associated with engineering projects in Africa. This could include features like risk registers, scenario planning, and impact analysis tools.
 
